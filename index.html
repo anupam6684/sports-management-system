@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sports Management System</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Sports Management System</h1>
+    </header>
+
+    <section class="dashboard">
+      <div class="card">
+        <h3>Total Players</h3>
+        <p id="playerCount">0</p>
+      </div>
+      <div class="card">
+        <h3>Total Teams</h3>
+        <p id="teamCount">0</p>
+      </div>
+      <div class="card">
+        <h3>Total Matches</h3>
+        <p id="matchCount">0</p>
+      </div>
+    </section>
+
+    <section class="box">
+      <h2>Add Player</h2>
+      <input type="text" id="playerName" placeholder="Player Name" />
+      <input type="number" id="playerAge" placeholder="Age" />
+      <input type="text" id="playerSport" placeholder="Sport" />
+      <input type="text" id="playerTeam" placeholder="Team" />
+      <button onclick="addPlayer()">Add Player</button>
+
+      <h2>Players List</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Name</th>
+            <th>Age</th>
+            <th>Sport</th>
+            <th>Team</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody id="playerTable"></tbody>
+      </table>
+    </section>
+
+    <section class="box">
+      <h2>Add Team</h2>
+      <input type="text" id="teamName" placeholder="Team Name" />
+      <input type="text" id="coachName" placeholder="Coach Name" />
+      <input type="text" id="teamSport" placeholder="Sport" />
+      <button onclick="addTeam()">Add Team</button>
+
+      <h2>Teams List</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Team</th>
+            <th>Coach</th>
+            <th>Sport</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody id="teamTable"></tbody>
+      </table>
+    </section>
+
+    <section class="box">
+      <h2>Add Match</h2>
+      <input type="text" id="teamA" placeholder="Team A" />
+      <input type="text" id="teamB" placeholder="Team B" />
+      <input type="date" id="matchDate" />
+      <input type="text" id="venue" placeholder="Venue" />
+      <input type="text" id="score" placeholder="Score" />
+      <button onclick="addMatch()">Add Match</button>
+
+      <h2>Matches List</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Team A</th>
+            <th>Team B</th>
+            <th>Date</th>
+            <th>Venue</th>
+            <th>Score</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody id="matchTable"></tbody>
+      </table>
+    </section>
+
+    <script src="script.js"></script>
+  </body>
+</html>
